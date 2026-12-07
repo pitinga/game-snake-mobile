@@ -1,5 +1,5 @@
 # Capture provenance
 
-- Source commit: ba63d4bd2442d17348d14f35af5264a53c413837
-- Godot 4.7.2, Xvfb, 720x1280; actual rendered states, not physical Android QA.
-- Migrated from the former central screenshot gallery; refresh with Capture game screenshots.
+- Source commit: 9efe7f1ad2d749814cb9cc6ab6f13b7231217d1e
+- Environment: Godot 4.7.2, Xvfb, 720x1280, test state only; not physical Android.
+- States: menu, gameplay, PRO preview.
